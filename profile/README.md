@@ -8,7 +8,7 @@ Website: [multivoid.dev](https://multivoid.dev)
 
 | Repository | Description |
 |---|---|
-| [Multivoid](https://github.com/VOTV-MP/Multivoid) | The client mod — standalone C++ DLL for UE4.27, reflection-driven state sync between host and clients |
+| [Multivoid](https://github.com/VOTV-MP/Multivoid) | The client mod — a UE4SS mod for UE4.27, reflection-driven state sync between host and clients |
 | [Multivoid-server](https://github.com/VOTV-MP/Multivoid-server) | Dedicated server — planned (the mod currently hosts from in-game) |
 | [Multivoid-wiki](https://github.com/VOTV-MP/Multivoid-wiki) | Documentation — installation, hosting guides, network protocol reference |
 
