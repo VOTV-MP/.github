@@ -15,4 +15,4 @@ Website: [multivoid.dev](https://multivoid.dev)
 ## Status
 
 Work in progress — alpha.
-[Multivoid](https://github.com/VOTV-MP/Multivoid) for the first release.
+[Multivoid](https://github.com/VOTV-MP/Multivoid)
